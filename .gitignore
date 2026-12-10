@@ -1,0 +1,6 @@
+*.rplt
+*.msg
+*.log
+*.out
+*.output
+__pycache__/

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<AnalysisResultFiles rpmxver="1000" rdsolverver="10.3.14547.0" os="WINDOWS" filename="LandingGear_Contact_HighStiffness_05\LandingGear_Contact_HighStiffness">
+    <Command ID="1" type="Dynamic" StartTime="0" text="sim/dyn, end = 20, step = 10000">
+        <!--File type="rplt" path=".\LandingGear_Contact_HighStiffness.rplt" datatype="New"-->
+        <File type="ran" path=".\LandingGear_Contact_HighStiffness.ran" datatype="New" />
+    </Command>
+    <Command ID="2" type="Stop" StartTime="20" text="stop" />
+</AnalysisResultFiles>

@@ -1,0 +1,24 @@
+{
+  "case": "00_Baseline",
+  "solver": "self-developed solver",
+  "success": true,
+  "duration_s": 20.0,
+  "output_step_s": 0.01,
+  "samples": 2001,
+  "reused_existing_successful_run": true,
+  "matching_rdyn_sha256": "6cc1157b1c24fafa3f40f9920405ce13723d985876464fbfcb76ede7de1694c1",
+  "reference_run": "E:\\nixiang\\example\\landing09_adams_rd\\final\\RecurDyn\\local_solver_run_20261130\\final_20s_comparison.json",
+  "metrics": {
+    "contact_onset_over_1N_s": 0.43025300000000033,
+    "contact_force_peak_N": 51898.644558721935,
+    "contact_force_peak_time_s": 0.47025300000000037,
+    "contact_force_impulse_Ns": 28649.66070442203,
+    "final_tire_cm_world_mm": [
+      -737.5097731726694,
+      896.8967980589106,
+      3.3609140329733327
+    ],
+    "tire_cm_y_min_mm": 402.8393899833314,
+    "tire_cm_y_max_mm": 924.7778297626453
+  }
+}

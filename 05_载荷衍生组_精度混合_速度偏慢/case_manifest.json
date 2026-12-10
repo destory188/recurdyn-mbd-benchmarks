@@ -1,0 +1,177 @@
+{
+  "source_model": "E:\\nixiang\\example\\landing09_adams_rd\\final\\RecurDyn\\LandingGear_AdamsContactMatched_Final.rdyn",
+  "source_sha256": "6cc1157b1c24fafa3f40f9920405ce13723d985876464fbfcb76ede7de1694c1",
+  "common_conditions": {
+    "units": "N, kg, mm, s",
+    "duration_s": 20.0,
+    "output_interval_s": 0.01,
+    "rss": "SIM/DYN, END=20, STEP=2000",
+    "report_end_time_s": 20.0,
+    "moving_bodies": 11,
+    "joints": 14,
+    "solid_contacts": 1,
+    "contact_name": "ADM_Tire_to_a3_Cuboid"
+  },
+  "verification": {
+    "all_variants_opened_with_RecurDyn_COM": true,
+    "physical_body_joint_contact_records_match_baseline": true,
+    "solver_load_adapters_recognize_each_added_element": true,
+    "full_20s_variant_dynamics_runs_performed": true,
+    "recurdyn_2025_standalone_runs_all_four_cases_successful": true,
+    "native_rplt_channels_exported": [
+      "Bodies/luntai/Pos_TX",
+      "Bodies/luntai/Pos_TY",
+      "Bodies/luntai/Pos_TZ",
+      "Contact/Solid Contact/ADM_Tire_to_a3_Cuboid/FM_SolidContact"
+    ],
+    "recurdyn_results_subfolder": "recurdyn_run_20s",
+    "curves_csv": "results_20s/recurdyn_20s_curves.csv"
+  },
+  "cases": [
+    {
+      "folder": "00_平滑响应基准_精度达标_速度达标",
+      "rdyn": "LandingGear_Baseline.rdyn",
+      "rmd": "LandingGear_Baseline.rmd",
+      "rss": "LandingGear_Baseline.rss",
+      "output": "LandingGear_Baseline.output",
+      "rdyn_sha256": "6cc1157b1c24fafa3f40f9920405ce13723d985876464fbfcb76ede7de1694c1",
+      "rmd_sha256": "9ee0d5d70013259dba9a6d0c2a577ceaad36521c3666eac9f218b9fe3ce2b1df",
+      "moving_bodies": 11,
+      "joints": 14,
+      "rmd_parts_including_ground": 12,
+      "solid_contact_count": 1,
+      "test_force_items": [],
+      "solver_adapter_loads": {
+        "translational_force": 0,
+        "rotational_axial_force": 0,
+        "axial_force": 0,
+        "bushing": 0
+      },
+      "variant": "Baseline case with no added load element."
+    },
+    {
+      "folder": "01_轮胎外力_精度未达标_速度未达标",
+      "rdyn": "LandingGear_TireForce.rdyn",
+      "rmd": "LandingGear_TireForce.rmd",
+      "rss": "LandingGear_TireForce.rss",
+      "output": "LandingGear_TireForce.output",
+      "rdyn_sha256": "a09e12fb0f6db2823571001940e6c471b7a88d545d675785c95218bbd4f7be00",
+      "rmd_sha256": "2573955ff52949f868ab5a7987a9fbef1bc570126c99a971bf723f542d792a32",
+      "moving_bodies": 11,
+      "joints": 14,
+      "rmd_parts_including_ground": 12,
+      "solid_contact_count": 1,
+      "test_force_items": [
+        {
+          "name": "TEST_Tire_ExternalForce_X",
+          "full_name": "TEST_Tire_ExternalForce_X@LandingGear_TireForce",
+          "kind": "translational_force",
+          "kind_source": "RecurDyn RMD TRANSLATIONAL_FORCE I/J/RM and FX/FY/FZ",
+          "base_marker": "Ground.Marker3@LandingGear_TireForce",
+          "action_marker": "luntai.Marker4@LandingGear_TireForce",
+          "reference_marker": "Ground.InertiaMarker@LandingGear_TireForce",
+          "force_component_expressions": [
+            "-100",
+            "0",
+            "0"
+          ],
+          "expression_initial_components": [
+            -100.0,
+            0.0,
+            0.0
+          ],
+          "raw_fields": {
+            "NAME": "'TEST_Tire_ExternalForce_X'",
+            "I": "45",
+            "J": "5",
+            "RM": "1",
+            "FX": "-100",
+            "FY": "0",
+            "FZ": "0"
+          },
+          "rmd_flags": [],
+          "base_ground_point_world_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference_ground_euler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference_ground_euler_type": 0
+        }
+      ],
+      "solver_adapter_loads": {
+        "translational_force": 1,
+        "rotational_axial_force": 0,
+        "axial_force": 0,
+        "bushing": 0
+      },
+      "variant": "Constant -100 N force along RMD global X at the tire center marker."
+    },
+    {
+      "folder": "02_轮轴扭矩_精度未达标_速度未达标",
+      "rdyn": "LandingGear_TireTorque.rdyn",
+      "rmd": "LandingGear_TireTorque.rmd",
+      "rss": "LandingGear_TireTorque.rss",
+      "output": "LandingGear_TireTorque.output",
+      "rdyn_sha256": "20621b58d03c795461647a692ecb6c65564d67003a0505f0b264497d1790b7b3",
+      "rmd_sha256": "0997994006cbf49d642458799268c1202f67a56126a410cf8745c5447c1cbf2e",
+      "moving_bodies": 11,
+      "joints": 14,
+      "rmd_parts_including_ground": 12,
+      "solid_contact_count": 1,
+      "test_force_items": [
+        {
+          "name": "TEST_Tire_AxleTorque",
+          "full_name": "TEST_Tire_AxleTorque@LandingGear_TireTorque",
+          "kind": "rotational_axial",
+          "kind_source": "RMD AXIAL_FORCE flags: ROTATION",
+          "base_marker": "yiiuiuyu.Marker3@LandingGear_TireTorque",
+          "action_marker": "luntai.Marker4@LandingGear_TireTorque",
+          "expression_text": "5000",
+          "raw_fields": {
+            "NAME": "'TEST_Tire_AxleTorque'",
+            "I": "45",
+            "J": "27",
+            "FUNCTION": "5000"
+          },
+          "rmd_flags": [
+            "ROTATION"
+          ],
+          "expression_initial_value": 5000.0
+        }
+      ],
+      "solver_adapter_loads": {
+        "translational_force": 0,
+        "rotational_axial_force": 1,
+        "axial_force": 0,
+        "bushing": 0
+      },
+      "variant": "Constant 5000 N mm (5 N m) torque on revolute joint J02_yiiuiuyu_luntai."
+    },
+    {
+      "folder": "03_衬套耦合_精度待验证_自研导入失败",
+      "rdyn": "LandingGear_TireFrameBushing.rdyn",
+      "rmd": "LandingGear_TireFrameBushing.rmd",
+      "rss": "LandingGear_TireFrameBushing.rss",
+      "output": "LandingGear_TireFrameBushing.output",
+      "rdyn_sha256": "df7feafaf831f37477b02f85d8b93ae9ea68f3f8b438b205fed2a0cad4949adf",
+      "rmd_sha256": "c3ce2fcadd9418be48dbf2055b9e03f7b734145e3cb9ce0e382a10fb17063dc1",
+      "moving_bodies": 11,
+      "joints": 14,
+      "rmd_parts_including_ground": 12,
+      "solid_contact_count": 1,
+      "test_force_items": [],
+      "solver_adapter_loads": {
+        "translational_force": 0,
+        "rotational_axial_force": 0,
+        "axial_force": 0,
+        "bushing": 1
+      },
+      "variant": "Six-axis linear bushing between luntai and yiiuiuyu; K=[2,2,2] N/mm, C=[0.1,0.1,0.1] N s/mm, KT=[50,50,50] N mm/rad, CT=[5,5,5] N mm s/rad."
+    }
+  ]
+}

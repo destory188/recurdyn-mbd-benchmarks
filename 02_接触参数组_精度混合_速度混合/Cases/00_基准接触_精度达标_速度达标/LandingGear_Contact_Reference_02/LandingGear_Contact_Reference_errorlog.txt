@@ -1,0 +1,4 @@
+﻿Error No.101c157 <Scope_ADM_Tire_to_a3_Cuboid_1> : There's no scope data.
+Error No.101c157 <Scope_CM_1> : There's no scope data.
+Error No.101c157 <Scope_CM_2> : There's no scope data.
+

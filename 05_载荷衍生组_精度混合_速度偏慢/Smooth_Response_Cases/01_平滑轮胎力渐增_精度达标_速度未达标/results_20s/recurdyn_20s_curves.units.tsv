@@ -1,0 +1,6 @@
+channel	unit	samples
+TIME	s	10001
+Bodies/luntai/Pos_TX	mm	10001
+Bodies/luntai/Pos_TY	mm	10001
+Bodies/luntai/Pos_TZ	mm	10001
+Contact/Solid Contact/ADM_Tire_to_a3_Cuboid/FM_SolidContact	N	10001

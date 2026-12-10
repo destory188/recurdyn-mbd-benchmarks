@@ -1,0 +1,68 @@
+{
+  "solver": "RecurDyn 2025 Standalone Solver",
+  "duration_s": 20.0,
+  "output_interval_s": 0.01,
+  "sample_count_per_case": 2001,
+  "case_metrics": [
+    {
+      "case": "基准",
+      "samples": 2001,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.43025300000000033,
+      "contact_force_peak_N": 51478.52954596093,
+      "contact_force_peak_time_s": 0.47025300000000037,
+      "tire_cm_x_final_mm": -737.5618840201976,
+      "tire_cm_y_final_mm": 896.8848120299881,
+      "tire_cm_z_final_mm": 3.3609140329742337,
+      "tire_cm_y_min_mm": 403.22393772652345,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 0.0,
+      "max_abs_contact_force_difference_from_baseline_N": 0.0
+    },
+    {
+      "case": "轮胎质心 −X 外力 2000 N",
+      "samples": 2001,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.2802530000000002,
+      "contact_force_peak_N": 103306.08498796701,
+      "contact_force_peak_time_s": 0.3102530000000002,
+      "tire_cm_x_final_mm": -740.5416416809537,
+      "tire_cm_y_final_mm": 896.0935657295308,
+      "tire_cm_z_final_mm": 3.3609140329742355,
+      "tire_cm_y_min_mm": 367.7171412793553,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 385.5539953912737,
+      "max_abs_contact_force_difference_from_baseline_N": 103306.08498796701
+    },
+    {
+      "case": "轮轴力矩 50 N·m，摩擦 0.65/0.75",
+      "samples": 2001,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.43025300000000033,
+      "contact_force_peak_N": 207167.3552148753,
+      "contact_force_peak_time_s": 3.38000300000013,
+      "tire_cm_x_final_mm": -1278.7077729166454,
+      "tire_cm_y_final_mm": 411.15281781513073,
+      "tire_cm_z_final_mm": 3.36091403297448,
+      "tire_cm_y_min_mm": 411.15281781513073,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 485.73199421485737,
+      "max_abs_contact_force_difference_from_baseline_N": 205829.1197960389
+    },
+    {
+      "case": "机架加速度下降 −8 mm/s²",
+      "samples": 2001,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.43025300000000033,
+      "contact_force_peak_N": 173841.39000871946,
+      "contact_force_peak_time_s": 17.610002999999004,
+      "tire_cm_x_final_mm": -2067.3647007119785,
+      "tire_cm_y_final_mm": 280.9347253618364,
+      "tire_cm_z_final_mm": 3.3609140329775187,
+      "tire_cm_y_min_mm": 280.9347253618364,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 615.9500866681517,
+      "max_abs_contact_force_difference_from_baseline_N": 172509.8985159202
+    }
+  ]
+}

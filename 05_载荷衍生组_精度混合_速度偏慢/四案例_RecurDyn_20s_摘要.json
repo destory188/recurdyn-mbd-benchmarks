@@ -1,0 +1,71 @@
+{
+  "solver": "RecurDyn 2025 Standalone Solver",
+  "duration_s": 20,
+  "step_count": 2000,
+  "cases": [
+    {
+      "case": "基准",
+      "samples": 2001,
+      "start_time_s": 0.0,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.43025300000000033,
+      "contact_force_peak_N": 51478.52954596093,
+      "contact_force_peak_time_s": 0.47025300000000037,
+      "tire_cm_x_final_mm": -737.5618840201976,
+      "tire_cm_y_final_mm": 896.8848120299881,
+      "tire_cm_z_final_mm": 3.3609140329742337,
+      "tire_cm_y_min_mm": 403.22393772652345,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 0.0,
+      "max_abs_contact_force_difference_from_baseline_N": 0.0
+    },
+    {
+      "case": "轮胎质心 −X 外力 100 N",
+      "samples": 2001,
+      "start_time_s": 0.0,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.4202530000000003,
+      "contact_force_peak_N": 55019.37839816291,
+      "contact_force_peak_time_s": 0.45025300000000035,
+      "tire_cm_x_final_mm": -737.7493498059425,
+      "tire_cm_y_final_mm": 896.8353959535265,
+      "tire_cm_z_final_mm": 3.3609140329742337,
+      "tire_cm_y_min_mm": 401.53050827858806,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 59.71824055479652,
+      "max_abs_contact_force_difference_from_baseline_N": 26290.133361691762
+    },
+    {
+      "case": "轮轴力矩 5 N·m",
+      "samples": 2001,
+      "start_time_s": 0.0,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.43025300000000033,
+      "contact_force_peak_N": 51478.529545960584,
+      "contact_force_peak_time_s": 0.47025300000000037,
+      "tire_cm_x_final_mm": -737.5618840201977,
+      "tire_cm_y_final_mm": 896.8848120299881,
+      "tire_cm_z_final_mm": 3.3609140329742337,
+      "tire_cm_y_min_mm": 403.2239377265213,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 1.5916157281026244e-11,
+      "max_abs_contact_force_difference_from_baseline_N": 5.289621185511351e-09
+    },
+    {
+      "case": "轮胎—机架衬套",
+      "samples": 2001,
+      "start_time_s": 0.0,
+      "end_time_s": 20.0,
+      "contact_onset_over_1N_s": 0.43025300000000033,
+      "contact_force_peak_N": 51478.529545960686,
+      "contact_force_peak_time_s": 0.47025300000000037,
+      "tire_cm_x_final_mm": -737.5618840201714,
+      "tire_cm_y_final_mm": 896.8848120299948,
+      "tire_cm_z_final_mm": 3.3609140329742337,
+      "tire_cm_y_min_mm": 403.2239377265259,
+      "tire_cm_y_max_mm": 924.777829722884,
+      "max_abs_tire_cm_y_difference_from_baseline_mm": 4.5702108764089644e-11,
+      "max_abs_contact_force_difference_from_baseline_N": 4.8603396862745285e-09
+    }
+  ]
+}

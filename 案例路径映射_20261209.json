@@ -1,0 +1,169 @@
+{
+  "organized_on": "2026-12-09",
+  "solver_code": {
+    "branch": "heads/frictionless-solver-2026-12-09",
+    "base_commit": "ff5e7d6836e2af36f761048e56aaaab5931492e4",
+    "working_tree_dirty_at_run": true,
+    "critical_file_sha256": {
+      "replica/spatial_graph_solver.py": "dbfe37ff7e99cdd1df39a3dd02cda585bbf10f16ee4dcce5cc6be40ee80ebe29",
+      "replica/webapp.py": "ed0956340f82b24f1e1c92638a303911f3e10835b611de72474e3aaa4a2ff6a4",
+      "replica/recurdyn_backend.py": "4eb1b6fed3afb67ee8534a1dedb274360473e44a9542b30771de610a634fe050",
+      "replica/mesh_contact.py": "e53b44f803cba6f2b20f26268078c2d53d2cf356a313d5e0ac258840f97805c5"
+    }
+  },
+  "organized_case_count": 25,
+  "archived_invalid_count": 1,
+  "archived_duplicate_count": 2,
+  "cases": [
+    {
+      "source_model_path": "3D滑块/3D滑块机构.rdyn",
+      "organized_case_folder": "01_滑块组_精度待补_速度混合/00_角速度驱动_精度达标_速度临界",
+      "case_id": "3D_3D",
+      "model_sha256": "fde773bb42c99e002714ac9314a8edba88f279df03e500a4d5fb4e1388caafb3"
+    },
+    {
+      "source_model_path": "3D滑块/3D滑块机构_力矩重力_低速20pct.rdyn",
+      "organized_case_folder": "01_滑块组_精度待补_速度混合/01_力矩低速20pct_精度待验证_速度达标",
+      "case_id": "3D_3D_____20pct",
+      "model_sha256": "6a301fb6c3505a586cff8194d34db8b8944f67c6ef0174d5205643b10028d934"
+    },
+    {
+      "source_model_path": "3D滑块/3D滑块机构_力矩重力_原生.rdyn",
+      "organized_case_folder": "01_滑块组_精度待补_速度混合/02_力矩重力_精度待验证_速度达标",
+      "case_id": "3D_3D",
+      "model_sha256": "8ca4a817ea7fbdd55b0800f47e154522f8afd2b4b378b7b755dfa4bae45392fb"
+    },
+    {
+      "source_model_path": "Contact_Parameter_Sweep_Delivery/Cases/00_Reference/LandingGear_Contact_Reference.rdyn",
+      "organized_case_folder": "02_接触参数组_精度混合_速度混合/Cases/00_基准接触_精度达标_速度达标",
+      "case_id": "Contact_Parameter_Sweep_Delivery_Cases_00_Reference_LandingGear_Contact_Reference",
+      "model_sha256": "153a33974d035cdc027f498fd33483a2c752201872fd81949eb9423db79c5284"
+    },
+    {
+      "source_model_path": "Contact_Parameter_Sweep_Delivery/Cases/01_SoftContact/LandingGear_Contact_Soft.rdyn",
+      "organized_case_folder": "02_接触参数组_精度混合_速度混合/Cases/01_软接触_精度达标_速度达标",
+      "case_id": "Contact_Parameter_Sweep_Delivery_Cases_01_SoftContact_LandingGear_Contact_Soft",
+      "model_sha256": "1a67d785b6d826925fa03c6eaea8f638546a5d22dcb572be7f487f7c0f8e3805"
+    },
+    {
+      "source_model_path": "Contact_Parameter_Sweep_Delivery/Cases/02_StiffContact/LandingGear_Contact_Stiff.rdyn",
+      "organized_case_folder": "02_接触参数组_精度混合_速度混合/Cases/02_硬接触_精度达标_速度达标",
+      "case_id": "Contact_Parameter_Sweep_Delivery_Cases_02_StiffContact_LandingGear_Contact_Stiff",
+      "model_sha256": "c53da8eb4bde83478f2b5849c52634467b18f7f7291ee39d6cdf4e0d976a221e"
+    },
+    {
+      "source_model_path": "Contact_Parameter_Sweep_Delivery/Cases/03_HighDamping/LandingGear_Contact_HighDamping.rdyn",
+      "organized_case_folder": "02_接触参数组_精度混合_速度混合/Cases/03_高阻尼_精度达标_速度达标",
+      "case_id": "Contact_Parameter_Sweep_Delivery_Cases_03_HighDamping_LandingGear_Contact_HighDamping",
+      "model_sha256": "5568674e5dd91b26da1c3bab9b144529c5aee6a781f66e489e16aece629391f6"
+    },
+    {
+      "source_model_path": "Contact_Parameter_Sweep_Delivery/Cases/04_LowFriction/LandingGear_Contact_LowFriction.rdyn",
+      "organized_case_folder": "02_接触参数组_精度混合_速度混合/Cases/04_低摩擦_精度未达标_速度未达标",
+      "case_id": "Contact_Parameter_Sweep_Delivery_Cases_04_LowFriction_LandingGear_Contact_LowFriction",
+      "model_sha256": "d0c87c277115e2ca67109e707c5b1436a6a77f72587dd8c0fc36cfd9df57d21e"
+    },
+    {
+      "source_model_path": "Contact_Parameter_Sweep_Delivery/Cases/05_HighStiffness/LandingGear_Contact_HighStiffness.rdyn",
+      "organized_case_folder": "02_接触参数组_精度混合_速度混合/Cases/05_高刚度_精度未达标_速度达标",
+      "case_id": "Contact_Parameter_Sweep_Delivery_Cases_05_HighStiffness_LandingGear_Contact_HighStiffness",
+      "model_sha256": "b7d4f9f1cdd8e7792f9c42ab2eec8715375e87c0364536dd9e12d2b11da34f2c"
+    },
+    {
+      "source_model_path": "Ground_10to30_Arch_Rebuild_20261202/Cases/Arch_R2500mm/Ground_Arch_R2500mm.rdyn",
+      "organized_case_folder": "03_地面接触组_精度混合_速度偏慢/Cases/00_R2500弧面_精度待验证_自研失败",
+      "case_id": "Ground_10to30_Arch_Rebuild_20261202_Cases_Arch_R2500mm_Ground_Arch_R2500mm",
+      "model_sha256": "18b00c573e1b95cdfbc38e56cbeff11bbbd1d917080ff51b4fc7dd85ab946d12"
+    },
+    {
+      "source_model_path": "Ground_10to30_Arch_Rebuild_20261202/Cases/Slope_10deg/Ground_Slope_10deg.rdyn",
+      "organized_case_folder": "03_地面接触组_精度混合_速度偏慢/Cases/01_10度坡面_精度未达标_速度未达标",
+      "case_id": "Ground_10to30_Arch_Rebuild_20261202_Cases_Slope_10deg_Ground_Slope_10deg",
+      "model_sha256": "874b493516fe4df129b2f80d485c5add5ae0696756cffa17637e05632e00a73e"
+    },
+    {
+      "source_model_path": "Ground_10to30_Arch_Rebuild_20261202/Cases/Slope_30deg/Ground_Slope_30deg.rdyn",
+      "organized_case_folder": "03_地面接触组_精度混合_速度偏慢/Cases/02_30度坡面_精度达标_速度未达标",
+      "case_id": "Ground_10to30_Arch_Rebuild_20261202_Cases_Slope_30deg_Ground_Slope_30deg",
+      "model_sha256": "dc8d052a9f59ed109d4d40aae031bef1df156e9f5e5929ea235d6662f9a9f13f"
+    },
+    {
+      "source_model_path": "Smooth_Response_Delivery/Cases/00_Baseline/LandingGear_Baseline_Smooth.rdyn",
+      "organized_case_folder": "04_平滑响应组_精度达标_速度混合/Cases/00_平滑基准_精度达标_速度达标",
+      "case_id": "Smooth_Response_Delivery_Cases_00_Baseline_LandingGear_Baseline_Smooth",
+      "model_sha256": "5d0290e275dc170b856f3af697d2680bb3ba81d0a689e795c9b5e21910677ed9"
+    },
+    {
+      "source_model_path": "Smooth_Response_Delivery/Cases/01_RampedTireForce/LandingGear_RampedTireForce.rdyn",
+      "organized_case_folder": "04_平滑响应组_精度达标_速度混合/Cases/01_轮胎力渐增_精度达标_速度未达标",
+      "case_id": "Smooth_Response_Delivery_Cases_01_RampedTireForce_LandingGear_RampedTireForce",
+      "model_sha256": "584de8096109e761427db2b90753057cb7dc6f30d3ee59d87d548689b38ca6ff"
+    },
+    {
+      "source_model_path": "Smooth_Response_Delivery/Cases/03_SmoothFrameSpeed/LandingGear_SmoothFrameSpeed.rdyn",
+      "organized_case_folder": "04_平滑响应组_精度达标_速度混合/Cases/02_机架平滑速度_精度达标_速度达标",
+      "case_id": "Smooth_Response_Delivery_Cases_03_SmoothFrameSpeed_LandingGear_SmoothFrameSpeed",
+      "model_sha256": "8700e2cadc4afdd28afa8591763d661cbb8cbd1c8902264d6b3eca18b256e0a5"
+    },
+    {
+      "source_model_path": "SolverTestCases/00_Baseline/LandingGear_Baseline.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/00_求解器基准_精度达标_速度达标",
+      "case_id": "SolverTestCases_00_Baseline_LandingGear_Baseline",
+      "model_sha256": "6cc1157b1c24fafa3f40f9920405ce13723d985876464fbfcb76ede7de1694c1"
+    },
+    {
+      "source_model_path": "SolverTestCases/01_Tire_ExternalForce/LandingGear_TireForce.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/01_轮胎外力_精度未达标_速度未达标",
+      "case_id": "SolverTestCases_01_Tire_ExternalForce_LandingGear_TireForce",
+      "model_sha256": "a09e12fb0f6db2823571001940e6c471b7a88d545d675785c95218bbd4f7be00"
+    },
+    {
+      "source_model_path": "SolverTestCases/02_Tire_AxleTorque/LandingGear_TireTorque.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/02_轮轴扭矩_精度未达标_速度未达标",
+      "case_id": "SolverTestCases_02_Tire_AxleTorque_LandingGear_TireTorque",
+      "model_sha256": "20621b58d03c795461647a692ecb6c65564d67003a0505f0b264497d1790b7b3"
+    },
+    {
+      "source_model_path": "SolverTestCases/03_Tire_Frame_Bushing/LandingGear_TireFrameBushing.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/03_衬套耦合_精度待验证_自研导入失败",
+      "case_id": "SolverTestCases_03_Tire_Frame_Bushing_LandingGear_TireFrameBushing",
+      "model_sha256": "df7feafaf831f37477b02f85d8b93ae9ea68f3f8b438b205fed2a0cad4949adf"
+    },
+    {
+      "source_model_path": "SolverTestCases/Distinct_Response_Cases/01_StrongTireForce/LandingGear_HighTireForce.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/Distinct_Response_Cases/01_强轮胎外力_精度达标_速度未达标",
+      "case_id": "SolverTestCases_Distinct_Response_Cases_01_StrongTireForce_LandingGear_HighTireForce",
+      "model_sha256": "6bf2407cde7e7485726a9ca44b750f4292ee762545c4ed992012f105abfd1363"
+    },
+    {
+      "source_model_path": "SolverTestCases/Distinct_Response_Cases/02_TorqueWithFriction/LandingGear_TorqueFriction.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/Distinct_Response_Cases/02_摩擦扭矩_精度未达标_速度达标",
+      "case_id": "SolverTestCases_Distinct_Response_Cases_02_TorqueWithFriction_LandingGear_TorqueFriction",
+      "model_sha256": "eb75c82bcca8c69820dd09509b3d8e69a12e5ad711fbc43e34bcf60ce707ebe2"
+    },
+    {
+      "source_model_path": "SolverTestCases/Distinct_Response_Cases/03_Frame_Accelerating/FrameAccelerating.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/Distinct_Response_Cases/03_机架加速_精度待验证_自研失败",
+      "case_id": "SolverTestCases_Distinct_Response_Cases_03_Frame_Accelerating_FrameAccelerating",
+      "model_sha256": "167b1af87d39f7ab5705bdeda8316f4d57e416749cc6f1634f8e716715f4aae8"
+    },
+    {
+      "source_model_path": "SolverTestCases/Smooth_Response_Cases/00_Baseline/LandingGear_Baseline_Smooth.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/Smooth_Response_Cases/00_平滑响应基准_精度达标_速度达标",
+      "case_id": "SolverTestCases_Smooth_Response_Cases_00_Baseline_LandingGear_Baseline_Smooth",
+      "model_sha256": "d59809a96b3a10c9c964f3bc1a678b2e7881a07167ebd3c719ba7395e134bd76"
+    },
+    {
+      "source_model_path": "SolverTestCases/Smooth_Response_Cases/01_RampedTireForce/LandingGear_RampedTireForce.rdyn",
+      "organized_case_folder": "05_载荷衍生组_精度混合_速度偏慢/Smooth_Response_Cases/01_平滑轮胎力渐增_精度达标_速度未达标",
+      "case_id": "SolverTestCases_Smooth_Response_Cases_01_RampedTireForce_LandingGear_RampedTireForce",
+      "model_sha256": "eebca0720a98ca89d3f5de3ad7b5a38aa2658202314acd885b77f213dba18fd9"
+    },
+    {
+      "source_model_path": "SolverTestCases/Smooth_Response_Cases/02_RampedTorqueFriction/LandingGear_RampedTorqueFriction.rdyn",
+      "organized_case_folder": "99_诊断案例_已知输入无效_不计评分/已确认无效/02_RampedTorqueFriction_已知输入无效_排除",
+      "case_id": "SolverTestCases_Smooth_Response_Cases_02_RampedTorqueFriction_LandingGear_RampedTorqueFriction",
+      "model_sha256": "ebbca37b3636d585a951649ccebc800ebf6fd6d996350c91c987f67469bcec6c"
+    }
+  ]
+}

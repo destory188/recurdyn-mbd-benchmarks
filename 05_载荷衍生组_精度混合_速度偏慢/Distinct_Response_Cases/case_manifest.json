@@ -1,0 +1,49 @@
+{
+  "title": "RecurDyn landing gear distinct response cases",
+  "solver": "RecurDyn 2025 Standalone Solver",
+  "common": {
+    "units": "N, kg, mm, s",
+    "duration_s": 20.0,
+    "rss": "SIM/DYN, END=20, STEP=2000",
+    "output_interval_s": 0.01,
+    "samples_per_case": 2001,
+    "moving_bodies": 11,
+    "joints": 14,
+    "solid_contacts": 1,
+    "contact_name": "ADM_Tire_to_a3_Cuboid",
+    "contact_force_channel": "Contact/Solid Contact/ADM_Tire_to_a3_Cuboid/FM_SolidContact",
+    "tire_cm_channels": [
+      "Bodies/luntai/Pos_TX",
+      "Bodies/luntai/Pos_TY",
+      "Bodies/luntai/Pos_TZ"
+    ]
+  },
+  "verification": {
+    "all_four_recurdyn_runs_completed_successfully": true,
+    "all_four_native_rplt_files_exist": true,
+    "all_four_csv_exports_have_2001_rows": true,
+    "case_geometry_and_initial_pose_shared": true
+  },
+  "cases": [
+    {
+      "folder": "00_Baseline",
+      "model": "LandingGear_Baseline",
+      "change": "Original baseline case; frame-slide velocity IF(TIME-2:0,0,-30); friction 0."
+    },
+    {
+      "folder": "01_StrongTireForce",
+      "model": "LandingGear_HighTireForce",
+      "change": "-2000 N along global -X at the tire center marker."
+    },
+    {
+      "folder": "02_TorqueWithFriction",
+      "model": "LandingGear_TorqueFriction",
+      "change": "50 N*m axial torque at J02; static/dynamic tire-ground friction 0.75/0.65."
+    },
+    {
+      "folder": "03_Frame_Accelerating",
+      "model": "FrameAccelerating",
+      "change": "Frame-slide commanded velocity IF(TIME-2:0,0,-8*(TIME-2)), corresponding to -8 mm/s^2 after 2 s."
+    }
+  ]
+}
