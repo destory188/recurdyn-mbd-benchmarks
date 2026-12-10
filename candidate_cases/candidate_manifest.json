@@ -1,0 +1,619 @@
+{
+  "generated_on": "2026-12-10",
+  "candidate_count": 29,
+  "candidates": [
+    {
+      "case_id": "benchmark_models__LandingGear_RetractDeployContact_Final_v3.pretest-backup-2026112__5c9fcf54",
+      "source": "benchmark_models",
+      "source_relative_path": "landing_gear_contact_archive_20261127/LandingGear_RetractDeployContact_Final_v3.pretest-backup-20261126.rdyn",
+      "sha256": "5c9fcf54fc9e189b917f71c2be3b51ed4483b9547b34e8ba085d70fe2e94b1dc",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_RetractDeployContact_Final_v3.pretest-backup-20261126.rdyn",
+        "LandingGear_RetractDeploy_contact_1p2s.csv",
+        "LandingGear_RetractDeploy_contact_curve.png",
+        "README.txt",
+        "landing-gear-contact-parity-2026-11-26.md",
+        "native-all-body-poses.csv",
+        "solver-speed-iteration-20261127.md"
+      ],
+      "folder": "candidate_cases/benchmark_models__LandingGear_RetractDeployContact_Final_v3.pretest-backup-2026112__5c9fcf54",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "benchmark_models__Sample_F_source__8506555b",
+      "source": "benchmark_models",
+      "source_relative_path": "sample_f_landinggear_20261117/Sample_F_source.rdyn",
+      "sha256": "8506555b757c88f3801283244d87756c78412f2261fc005c392ba95681cfe4ac",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "README.md",
+        "Sample_F_0to15.rss",
+        "Sample_F_no_colink.rmd",
+        "Sample_F_source.rdyn",
+        "native_poses.csv",
+        "native_poses.units.tsv",
+        "self_trajectory.csv",
+        "self_trajectory.units.tsv"
+      ],
+      "folder": "candidate_cases/benchmark_models__Sample_F_source__8506555b",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing08__LandingGear_ADM_ContactThenSlide_Final_v2__ba57fcce",
+      "source": "landing08",
+      "source_relative_path": "comparison_run_20261128/LandingGear_ADM_ContactThenSlide_Final_v2.rdyn",
+      "sha256": "ba57fcce69c9581a7e4b6b73db065c91c630e4e0602bb3729132e1d7f686396e",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_ADM_ContactThenSlide_Final_v2.rdyn",
+        "adams_tire_com_corrected.csv",
+        "paired_common_0_14p5.csv",
+        "paired_contact_force_20s.csv",
+        "paired_metrics.csv",
+        "rdyn_contact_detail_20s.csv"
+      ],
+      "folder": "candidate_cases/landing08__LandingGear_ADM_ContactThenSlide_Final_v2__ba57fcce",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing08__LandingGear_AdamsContactAligned__29b7b4a6",
+      "source": "landing08",
+      "source_relative_path": "comparison_run_20261130/LandingGear_AdamsContactAligned.rdyn",
+      "sha256": "29b7b4a6fd69a21c7fe1812e3931f2cec8956b50d47c952ca32fcfdceb0798ad",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_AdamsContactAligned.rdyn",
+        "LandingGear_AdamsContactAligned.rmd",
+        "adams_recurdyn_trajectory_force_comparison.png",
+        "latest_landing03_vs_recurdyn_20s_comparison.csv",
+        "latest_landing03_vs_recurdyn_20s_comparison.png",
+        "match_20s_1ms.rss",
+        "paired_adams_rd_trajectory_0_14p49.csv"
+      ],
+      "folder": "candidate_cases/landing08__LandingGear_AdamsContactAligned__29b7b4a6",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing08__LandingGear_Compare_20s__ec442259",
+      "source": "landing08",
+      "source_relative_path": "comparison_run_20261128/rdyn_final20s_unique/LandingGear_Compare_20s.rdyn",
+      "sha256": "ec442259ad4010aff342a48694892955ea785906d48fad4a10bbf5dc86c1cd5e",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Compare_20s.rdyn",
+        "rd_output.csv",
+        "rd_output_matched.csv"
+      ],
+      "folder": "candidate_cases/landing08__LandingGear_Compare_20s__ec442259",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__3D__4df85159",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/01_曲柄滑块基准/02_力矩与重力/3D滑块机构_力矩重力_原生.rdyn",
+      "sha256": "4df85159fd4d2246c9bf9fc42646225e5137aab38a536fa14d46c71375263b7a",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "3D滑块机构_力矩与重力.ran",
+        "3D滑块机构_力矩与重力.req",
+        "3D滑块机构_力矩与重力.rmd",
+        "3D滑块机构_力矩与重力.rss",
+        "3D滑块机构_力矩重力_原生.rdyn"
+      ],
+      "folder": "candidate_cases/landing09__3D__4df85159",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__Ground_Arch_R2500mm__dac9998d",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Root_Archived_Items_20261204/Ground_Slope_Arch_Rerun_20261204/Cases/Arch_R2500mm/Ground_Arch_R2500mm.rdyn",
+      "sha256": "dac9998d363a86115d394030c50c4ed058035a1d6bb68ff053ffbed5c6477f96",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "Ground_Arch_R2500mm.ran",
+        "Ground_Arch_R2500mm.rdyn",
+        "Ground_Arch_R2500mm.req",
+        "Ground_Arch_R2500mm.rmd",
+        "Ground_Arch_R2500mm.rpmx",
+        "Ground_Arch_R2500mm.rss",
+        "Ground_Arch_R2500mm_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "Ground_Arch_R2500mm_REPORTSTEP.icf",
+        "result_selected.csv",
+        "result_selected.units.tsv"
+      ],
+      "folder": "candidate_cases/landing09__Ground_Arch_R2500mm__dac9998d",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__Ground_Slope_20deg__8e4d6f68",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Root_Archived_Items_20261204/Ground_Slope_Arch_Rerun_20261204/Cases/Slope_20deg/Ground_Slope_20deg.rdyn",
+      "sha256": "8e4d6f68a8e31721e92f27e7c71684275e3a025e466f56ce7aed4fe08d8b974e",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "Ground_Slope_20deg.ran",
+        "Ground_Slope_20deg.rdyn",
+        "Ground_Slope_20deg.req",
+        "Ground_Slope_20deg.rmd",
+        "Ground_Slope_20deg.rpmx",
+        "Ground_Slope_20deg.rss",
+        "Ground_Slope_20deg_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "Ground_Slope_20deg_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__Ground_Slope_20deg__8e4d6f68",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_AdamsContactAligned_old_drive8p5s__8278e0ec",
+      "source": "landing09",
+      "source_relative_path": "recurdyn/archive_pre_matched/LandingGear_AdamsContactAligned_old_drive8p5s.rdyn",
+      "sha256": "8278e0ecd2ade94e3acd5880e5c73f9e1acfa34adf6e0d32bdc6a91ba6463279",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_AdamsContactAligned_old_drive8p5s.rdyn",
+        "LandingGear_AdamsContactMatched_pre_final.con",
+        "LandingGear_AdamsContactMatched_pre_final.rmd",
+        "matched_20s_10ms_pre_final.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_AdamsContactAligned_old_drive8p5s__8278e0ec",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_HighDamping__008a8b40",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_20261201/Cases/03_HighDamping/LandingGear_Contact_HighDamping.rdyn",
+      "sha256": "008a8b40e3968a66f027c16d7166d05629310ffcf6d3a7c8eb3700178c6d509a",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_HighDamping.ran",
+        "LandingGear_Contact_HighDamping.rdyn",
+        "LandingGear_Contact_HighDamping.req",
+        "LandingGear_Contact_HighDamping.rmd",
+        "LandingGear_Contact_HighDamping.rpmx",
+        "LandingGear_Contact_HighDamping.rss",
+        "LandingGear_Contact_HighDamping_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Contact_HighDamping_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_HighDamping__008a8b40",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_HighDamping__44986991",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_Delivery/Cases/03_HighDamping/LandingGear_Contact_HighDamping.rdyn",
+      "sha256": "44986991242ed8d7377543829b09593c0ccc0cbcafc54dccfd902acd453f5b73",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_HighDamping.rdyn",
+        "LandingGear_Contact_HighDamping.rmd",
+        "LandingGear_Contact_HighDamping.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_HighDamping__44986991",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_LowFriction__86880e1c",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_Delivery/Cases/04_LowFriction/LandingGear_Contact_LowFriction.rdyn",
+      "sha256": "86880e1c97b034cf3666be6b701dd218626c4f3891fe93aab041634f7da45215",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_LowFriction.rdyn",
+        "LandingGear_Contact_LowFriction.rmd",
+        "LandingGear_Contact_LowFriction.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_LowFriction__86880e1c",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_LowFriction__87f33fb6",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_20261201/Cases/04_LowFriction/LandingGear_Contact_LowFriction.rdyn",
+      "sha256": "87f33fb6e8aaabac9851c93383c476b9284a29118d8fea41abfa88ead13524b0",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_LowFriction.ran",
+        "LandingGear_Contact_LowFriction.rdyn",
+        "LandingGear_Contact_LowFriction.req",
+        "LandingGear_Contact_LowFriction.rmd",
+        "LandingGear_Contact_LowFriction.rpmx",
+        "LandingGear_Contact_LowFriction.rss",
+        "LandingGear_Contact_LowFriction_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Contact_LowFriction_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_LowFriction__87f33fb6",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_Soft__51c16388",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_20261201/Cases/01_SoftContact/LandingGear_Contact_Soft.rdyn",
+      "sha256": "51c1638879277d74534181aa239502286d03801bcda89f99d4d43e6916dec638",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_Soft.ran",
+        "LandingGear_Contact_Soft.rdyn",
+        "LandingGear_Contact_Soft.req",
+        "LandingGear_Contact_Soft.rmd",
+        "LandingGear_Contact_Soft.rpmx",
+        "LandingGear_Contact_Soft.rss",
+        "LandingGear_Contact_Soft_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Contact_Soft_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_Soft__51c16388",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_Soft__c56893fc",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_Delivery/Cases/01_SoftContact/LandingGear_Contact_Soft.rdyn",
+      "sha256": "c56893fcc8a2750231c6e2996c3b345fcb26ad8f1024d4cdbe14b9d95a04af99",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_Soft.rdyn",
+        "LandingGear_Contact_Soft.rmd",
+        "LandingGear_Contact_Soft.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_Soft__c56893fc",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_Stiff__90c0a225",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_20261201/Cases/02_StiffContact/LandingGear_Contact_Stiff.rdyn",
+      "sha256": "90c0a225d59459d66d69a9f88aef6f1933c043950f1434bf3ef13f40fde7d85a",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_Stiff.ran",
+        "LandingGear_Contact_Stiff.rdyn",
+        "LandingGear_Contact_Stiff.req",
+        "LandingGear_Contact_Stiff.rmd",
+        "LandingGear_Contact_Stiff.rpmx",
+        "LandingGear_Contact_Stiff.rss",
+        "LandingGear_Contact_Stiff_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Contact_Stiff_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_Stiff__90c0a225",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Contact_Stiff__e4200db8",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Contact_Parameter_Sweep_Delivery/Cases/02_StiffContact/LandingGear_Contact_Stiff.rdyn",
+      "sha256": "e4200db8f847b85977b63c8946fdd25787dc70928e37efa100664e766c3148a3",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Contact_Stiff.rdyn",
+        "LandingGear_Contact_Stiff.rmd",
+        "LandingGear_Contact_Stiff.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Contact_Stiff__e4200db8",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Arch_R2500__208cc571",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/LandingGear_GroundShape_Comparison_20s/Cases/04_Arch_R2500/LandingGear_Ground_Arch_R2500.rdyn",
+      "sha256": "208cc5716dc401d34393cadc401e98e41ec48c70c122fae36dfb27af972b9e6d",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Arch_R2500.rdyn",
+        "LandingGear_Ground_Arch_R2500.rmd",
+        "LandingGear_Ground_Arch_R2500.rss",
+        "arch_corrected_export.rmd",
+        "arch_updated_export.rmd",
+        "probe_export.rmd"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Arch_R2500__208cc571",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Arch_R2500__49f373fd",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Root_Archived_Items_20261204/GroundSurface_10to30_Arch_20s/Cases/04_Arch_R2500/LandingGear_Ground_Arch_R2500.rdyn",
+      "sha256": "49f373fd285c516c2e287359860a65d7741e41fd06819c554c1958c139a3fd82",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Arch_R2500.rdyn",
+        "LandingGear_Ground_Arch_R2500.rmd",
+        "LandingGear_Ground_Arch_R2500.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Arch_R2500__49f373fd",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Arch_R2500__798e4cc6",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/LandingGear_GroundShape_Comparison_20s/Cases/04_Arch_R2500_Final/LandingGear_Ground_Arch_R2500.rdyn",
+      "sha256": "798e4cc64b11fca479a3604e66b3a249f25f46451e7211c5915c65172061ec1f",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Arch_R2500.ran",
+        "LandingGear_Ground_Arch_R2500.rdyn",
+        "LandingGear_Ground_Arch_R2500.req",
+        "LandingGear_Ground_Arch_R2500.rmd",
+        "LandingGear_Ground_Arch_R2500.rpmx",
+        "LandingGear_Ground_Arch_R2500.rss",
+        "LandingGear_Ground_Arch_R2500_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Ground_Arch_R2500_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Arch_R2500__798e4cc6",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Slope_10deg__1894f1d0",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/LandingGear_GroundShape_Comparison_20s/Cases/01_Slope_10deg/LandingGear_Ground_Slope_10deg.rdyn",
+      "sha256": "1894f1d00305b443b6a1ffea9a7b55819137d5f8f4304986d69381e595e733c3",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Slope_10deg.ran",
+        "LandingGear_Ground_Slope_10deg.rdyn",
+        "LandingGear_Ground_Slope_10deg.req",
+        "LandingGear_Ground_Slope_10deg.rmd",
+        "LandingGear_Ground_Slope_10deg.rpmx",
+        "LandingGear_Ground_Slope_10deg.rss",
+        "LandingGear_Ground_Slope_10deg_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Ground_Slope_10deg_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Slope_10deg__1894f1d0",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Slope_10deg__728af659",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Root_Archived_Items_20261204/GroundSurface_10to30_Arch_20s/Cases/01_Slope_10deg/LandingGear_Ground_Slope_10deg.rdyn",
+      "sha256": "728af6596e4872e83de13cec6b49b747dd6ba69a8f0a0fbd2f90f09887cd3c44",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Slope_10deg.rdyn",
+        "LandingGear_Ground_Slope_10deg.rmd",
+        "LandingGear_Ground_Slope_10deg.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Slope_10deg__728af659",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Slope_20deg__3852f6f0",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/LandingGear_GroundShape_Comparison_20s/Cases/02_Slope_20deg/LandingGear_Ground_Slope_20deg.rdyn",
+      "sha256": "3852f6f0d56e9e25913fe5e241aed96d4c97bba65f41e5eb0ba0594e9d45f265",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Slope_20deg.ran",
+        "LandingGear_Ground_Slope_20deg.rdyn",
+        "LandingGear_Ground_Slope_20deg.req",
+        "LandingGear_Ground_Slope_20deg.rmd",
+        "LandingGear_Ground_Slope_20deg.rpmx",
+        "LandingGear_Ground_Slope_20deg.rss",
+        "LandingGear_Ground_Slope_20deg_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Ground_Slope_20deg_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Slope_20deg__3852f6f0",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Slope_20deg__bac95d9e",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Root_Archived_Items_20261204/GroundSurface_10to30_Arch_20s/Cases/02_Slope_20deg/LandingGear_Ground_Slope_20deg.rdyn",
+      "sha256": "bac95d9e0b3913651535be4d5a2ccfc333bf890f080085ff71bc05041356f4cb",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Slope_20deg.rdyn",
+        "LandingGear_Ground_Slope_20deg.rmd",
+        "LandingGear_Ground_Slope_20deg.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Slope_20deg__bac95d9e",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Ground_Slope_30deg__8a131846",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/LandingGear_GroundShape_Comparison_20s/Cases/03_Slope_30deg/LandingGear_Ground_Slope_30deg.rdyn",
+      "sha256": "8a131846a1e05ee15221d78a5eb16e84c3392d48aa79371cc3dd8b39b350b23e",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Ground_Slope_30deg.ran",
+        "LandingGear_Ground_Slope_30deg.rdyn",
+        "LandingGear_Ground_Slope_30deg.req",
+        "LandingGear_Ground_Slope_30deg.rmd",
+        "LandingGear_Ground_Slope_30deg.rpmx",
+        "LandingGear_Ground_Slope_30deg.rss",
+        "LandingGear_Ground_Slope_30deg_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Ground_Slope_30deg_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Ground_Slope_30deg__8a131846",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_RampedTorqueFriction__701156d6",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Smooth_Response_Delivery/Cases/02_RampedTorqueFriction/LandingGear_RampedTorqueFriction.rdyn",
+      "sha256": "701156d6961cce720ce888cdb67648caf80a69e585d9bd6a8017e449917ca85d",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_RampedTorqueFriction.rdyn",
+        "LandingGear_RampedTorqueFriction.rmd",
+        "LandingGear_RampedTorqueFriction.rss"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_RampedTorqueFriction__701156d6",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Slope_Neg5__ed63dfad",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Ground_Shape_Comparisons_20261202/Cases/02_Slope_Neg5/LandingGear_Slope_Neg5.rdyn",
+      "sha256": "ed63dfad39c9b790d4a3d510d8b1338963cfbae3903e1b365333dcbafb83c922",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Slope_Neg5.ran",
+        "LandingGear_Slope_Neg5.rdyn",
+        "LandingGear_Slope_Neg5.req",
+        "LandingGear_Slope_Neg5.rmd",
+        "LandingGear_Slope_Neg5.rpmx",
+        "LandingGear_Slope_Neg5.rss",
+        "LandingGear_Slope_Neg5_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Slope_Neg5_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Slope_Neg5__ed63dfad",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Slope_Pos10__1232ce19",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Ground_Shape_Comparisons_20261202/Cases/03_Slope_Pos10/LandingGear_Slope_Pos10.rdyn",
+      "sha256": "1232ce19027d7355743e4bbaa2bcf48b09d04745cfd8d2ca8905c8e63f548cd3",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Slope_Pos10.ran",
+        "LandingGear_Slope_Pos10.rdyn",
+        "LandingGear_Slope_Pos10.req",
+        "LandingGear_Slope_Pos10.rmd",
+        "LandingGear_Slope_Pos10.rpmx",
+        "LandingGear_Slope_Pos10.rss",
+        "LandingGear_Slope_Pos10_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Slope_Pos10_REPORTSTEP.icf"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Slope_Pos10__1232ce19",
+      "scanned_on": "2026-12-10"
+    },
+    {
+      "case_id": "landing09__LandingGear_Slope_Pos5__c3afcc6f",
+      "source": "landing09",
+      "source_relative_path": "final/RecurDyn/_case_cleanup_archive_20261204/Old_Workspaces_20261204/Ground_Shape_Comparisons_20261202/Cases/01_Slope_Pos5/LandingGear_Slope_Pos5.rdyn",
+      "sha256": "c3afcc6f4cf503ab67a6c8799593101c91eb978a0a0813a57e74019ea856c71e",
+      "status": "candidate_unverified",
+      "accuracy": "not measured",
+      "speed": "not measured",
+      "files": [
+        "LandingGear_Slope_Pos5.ran",
+        "LandingGear_Slope_Pos5.rdyn",
+        "LandingGear_Slope_Pos5.req",
+        "LandingGear_Slope_Pos5.rmd",
+        "LandingGear_Slope_Pos5.rpmx",
+        "LandingGear_Slope_Pos5.rss",
+        "LandingGear_Slope_Pos5_ADM_Tire_to_a3_Cuboid@Model5.con",
+        "LandingGear_Slope_Pos5_REPORTSTEP.icf",
+        "recurdyn_20s_curves.csv",
+        "recurdyn_20s_curves.units.tsv"
+      ],
+      "folder": "candidate_cases/landing09__LandingGear_Slope_Pos5__c3afcc6f",
+      "scanned_on": "2026-12-10"
+    }
+  ],
+  "skipped": [
+    {
+      "source": "landing09",
+      "source_relative_path": "recurdyn/_unit_length1_test.rdyn",
+      "sha256": "01063835eeb890aae92f0b7bd22f3ee7bb443b927e36fb116a452225c0d6e33f",
+      "reason": "companion RMD contains a workstation-local absolute path",
+      "files": [
+        "UnitSysProbeX0.rmd",
+        "UnitSysProbeX1.rmd",
+        "UnitSysProbeX2.rmd",
+        "UnitSysProbeX3.rmd",
+        "UnitSysProbeX4.rmd",
+        "UnitSysProbeX5.rmd"
+      ]
+    },
+    {
+      "source": "landing09",
+      "source_relative_path": "recurdyn/LandingGear_MKS_UnitTest.rdyn",
+      "sha256": "b9556e92c2f45899f13ba643b737afc198150b0517877ea6fe220ca90dec75af",
+      "reason": "companion RMD contains a workstation-local absolute path",
+      "files": [
+        "UnitSysProbeX0.rmd",
+        "UnitSysProbeX1.rmd",
+        "UnitSysProbeX2.rmd",
+        "UnitSysProbeX3.rmd",
+        "UnitSysProbeX4.rmd",
+        "UnitSysProbeX5.rmd"
+      ]
+    },
+    {
+      "source": "landing09",
+      "source_relative_path": "recurdyn/LandingGear_MKS_UnitTest2.rdyn",
+      "sha256": "8fdb5d4be6532cc0f5dfd149b7898a19bb40dece5caad649d315082f0f7ac351",
+      "reason": "companion RMD contains a workstation-local absolute path",
+      "files": [
+        "UnitSysProbeX0.rmd",
+        "UnitSysProbeX1.rmd",
+        "UnitSysProbeX2.rmd",
+        "UnitSysProbeX3.rmd",
+        "UnitSysProbeX4.rmd",
+        "UnitSysProbeX5.rmd"
+      ]
+    },
+    {
+      "source": "landing09",
+      "source_relative_path": "recurdyn/UnitProbe_Length0.rdyn",
+      "sha256": "aca96ba11e8c039e6940d2151f1545356f090fb3aaf26d276698dc42bbadc0a0",
+      "reason": "companion RMD contains a workstation-local absolute path",
+      "files": [
+        "UnitSysProbeX0.rmd",
+        "UnitSysProbeX1.rmd",
+        "UnitSysProbeX2.rmd",
+        "UnitSysProbeX3.rmd",
+        "UnitSysProbeX4.rmd",
+        "UnitSysProbeX5.rmd"
+      ]
+    }
+  ]
+}

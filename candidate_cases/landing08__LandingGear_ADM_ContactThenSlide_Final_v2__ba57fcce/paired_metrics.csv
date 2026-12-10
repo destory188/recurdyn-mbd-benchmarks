@@ -1,0 +1,15 @@
+metric,unit,value,interpretation
+RMS_precontact_3D_position_error,mm,3.0766,0-0.42 s; CM relative displacement before contact
+Peak_precontact_3D_position_error,mm,6.3962,0-0.42 s; CM relative displacement
+RMS_precontact_3D_velocity_error,m/s,0.019925,Adams CM velocity derived by centered finite differences
+Peak_precontact_3D_velocity_error,m/s,0.034488,Adams CM velocity derived by finite differences
+RMS_3D_trajectory_difference_0_14p5,m,0.496338,Behavior divergence after contact; not solver accuracy
+Peak_3D_trajectory_difference_0_14p5,m,0.818414,Behavior divergence after contact; not solver accuracy
+End_3D_trajectory_difference_at_14p5,m,0.685927,Behavior divergence after contact
+RecurDyn_contact_force_peak_0_20s,N,776321.12,0.431 s; Adams contact channels are zero throughout
+RecurDyn_contact_force_RMS_0_20s,N,15347.58,Includes zero-force times
+RecurDyn_contact_force_mean_abs_0_20s,N,1666.74,Includes zero-force times
+RecurDyn_contact_force_final_20s,N,1348.7749,At 20 s
+RecurDyn_CPU_time,s,12.59,Successful 20 s run; 40000 report steps
+Adams_CPU_time,s,25.8594,Successful 20 s run
+CPU_speed_ratio_RD_over_Adams,x,2.054,Single case on this machine

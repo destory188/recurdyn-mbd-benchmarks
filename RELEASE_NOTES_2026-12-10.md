@@ -8,3 +8,7 @@
 - Model files were copied as-is. `validation_cases` style `-text` handling is used to preserve original line endings and model bytes.
 - The private software repository and its solver source were not made public by this release.
 - Content license: CC BY 4.0 for original benchmark materials contributed here; third-party notices and RecurDyn trademarks/software are excluded.
+
+## Additional future-use candidates
+
+An additional 29 unique RDYN variants from the landing gear archive and benchmark_models have been added under `candidate_cases/`. They are unverified and are explicitly excluded from the solver accuracy/speed conclusions. Four unit-probe models were withheld because their companion RMD files contain workstation-local absolute paths.
